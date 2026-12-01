@@ -31,6 +31,7 @@ in
       ".local/scripts".source = "${dotfiles}/.local/scripts";
       ".local/start-page".source = "${dotfiles}/.local/start-page";
       ".local/.hyprland_mode".text = "normal\n";
+      ".local/lua-utils".source = "${dotfiles}/.local/lua-utils";
     }
   ];
 
