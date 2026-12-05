@@ -3,7 +3,7 @@
   xdg.mimeApps = {
     enable = true;
     defaultApplications = {
-      "application/pdf" = "papers";
+      "application/pdf" = "okular";
       "image/jpeg" = "qimgv";
       "image/png" = "qimgv";
       "image/gif" = "qimgv";

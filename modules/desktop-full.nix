@@ -10,7 +10,7 @@
     thunar
     grim
     dracula-theme
-    papers
+    kdePackages.okular
     qimgv
     slurp
   ];
