@@ -11,5 +11,6 @@
     wl-clipboard
     fastfetch
     imagemagick
+    delta
   ];
 }
