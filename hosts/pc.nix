@@ -21,5 +21,6 @@
     "python"
     "debug"
     "embedded"
+    "javascript"
   ];
 }
