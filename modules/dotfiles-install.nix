@@ -7,7 +7,10 @@
 let
   configDirs = builtins.attrNames (builtins.readDir "${dotfiles}/.config");
 
-  blacklist = [ "Code" ];
+  blacklist = [
+    "Code"
+    "systemd"
+  ];
   filteredConfigDirs = lib.filter (dir: !(builtins.elem dir blacklist)) configDirs;
 
   configAttrs = builtins.listToAttrs (
