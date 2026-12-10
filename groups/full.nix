@@ -16,5 +16,6 @@
     ../modules/dotfiles-install.nix
     ../modules/waybar.nix
     ../modules/kindle.nix
+    ../modules/unfree.nix
   ];
 }

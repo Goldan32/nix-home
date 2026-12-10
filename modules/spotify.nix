@@ -1,12 +1,6 @@
-{ lib, pkgs, ... }:
+{ pkgs, ... }:
 {
-  home.packages = with pkgs; [
-    spotify
-  ];
+  allowedUnfreePackages = [ "spotify" ];
 
-  nixpkgs.config.allowUnfreePredicate =
-    pkg:
-    builtins.elem (lib.getName pkg) [
-      "spotify"
-    ];
+  home.packages = [ pkgs.spotify ];
 }

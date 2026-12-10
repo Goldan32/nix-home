@@ -1,12 +1,6 @@
-{ lib, pkgs, ... }:
+{ pkgs, ... }:
 {
-  home.packages = with pkgs; [
-    obsidian
-  ];
+  allowedUnfreePackages = [ "obsidian" ];
 
-  nixpkgs.config.allowUnfreePredicate =
-    pkg:
-    builtins.elem (lib.getName pkg) [
-      "obsidian"
-    ];
+  home.packages = [ pkgs.obsidian ];
 }
