@@ -4,6 +4,7 @@
     ../groups/full.nix
     ../modules/signal.nix
     ../modules/godot.nix
+    ../modules/spotify.nix
   ];
 
   home.username = "goldan";
